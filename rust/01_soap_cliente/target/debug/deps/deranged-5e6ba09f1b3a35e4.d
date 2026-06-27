@@ -1,0 +1,8 @@
+C:\Users\alexi\soap-multilenguaje-numberconversion\rust\01_soap_cliente\target\debug\deps\deranged-5e6ba09f1b3a35e4.d: C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.8\src\lib.rs C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.8\src\unsafe_wrapper.rs
+
+C:\Users\alexi\soap-multilenguaje-numberconversion\rust\01_soap_cliente\target\debug\deps\libderanged-5e6ba09f1b3a35e4.rlib: C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.8\src\lib.rs C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.8\src\unsafe_wrapper.rs
+
+C:\Users\alexi\soap-multilenguaje-numberconversion\rust\01_soap_cliente\target\debug\deps\libderanged-5e6ba09f1b3a35e4.rmeta: C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.8\src\lib.rs C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.8\src\unsafe_wrapper.rs
+
+C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.8\src\lib.rs:
+C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.8\src\unsafe_wrapper.rs:

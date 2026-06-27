@@ -1,0 +1,7 @@
+C:\Users\alexi\soap-multilenguaje-numberconversion\rust\01_soap_cliente\target\debug\deps\tower_service-3d89b48e7529514a.d: C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tower-service-0.3.3\src\lib.rs
+
+C:\Users\alexi\soap-multilenguaje-numberconversion\rust\01_soap_cliente\target\debug\deps\libtower_service-3d89b48e7529514a.rlib: C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tower-service-0.3.3\src\lib.rs
+
+C:\Users\alexi\soap-multilenguaje-numberconversion\rust\01_soap_cliente\target\debug\deps\libtower_service-3d89b48e7529514a.rmeta: C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tower-service-0.3.3\src\lib.rs
+
+C:\Users\alexi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tower-service-0.3.3\src\lib.rs:
